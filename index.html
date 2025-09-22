@@ -3,16 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Special Todo App</title>
+    <title>Todo App</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="container">
-      <h1>🌟 My Todo List</h1>
-      <div class="todo-input">
-        <input type="text" id="inputValue" placeholder="Enter your task..." />
-        <button class="btn">Add</button>
-      </div>
+    <div class="todo-container">
+      <h1>Todo List</h1>
+      <form id="todoForm">
+        <input
+          type="text"
+          id="inputValue"
+          placeholder="Enter a task..."
+          required
+        />
+        <button type="submit" class="btn">Add</button>
+      </form>
       <ul class="todo-lists-elem"></ul>
     </div>
 
